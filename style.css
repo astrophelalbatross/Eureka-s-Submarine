@@ -1,0 +1,73 @@
+
+
+body {
+    background-image: url("images/submarinehub.png");
+    background-size: 100vw;
+    background-repeat: no-repeat;
+}
+.image-text-container {
+  margin: 15px;
+  text-align: center;
+}
+
+.clickable-image {
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+  position:absolute;
+}
+
+.clickable-image:hover {
+  transform: scale(1.05);
+}
+
+.text-box {
+  width: 40vw;
+  background-color:rgb(41, 33, 24, 0.5);
+  color:#c1bbb5;
+  border: solid 5px;
+  border-radius: 10%;
+  border-color: rgb(79, 59, 46);
+  padding: 10px;
+  position: absolute;
+  bottom: 1vh;
+  left: 30vw;
+}
+
+.solvescreen {
+  position: absolute;
+  right:12vw;
+  bottom: 20vh;
+}
+
+
+.item {
+  position: absolute;
+  height:100px;
+}
+
+/* Hide the actual radio circle */
+.item input[type="radio"] {
+  display: none;
+}
+
+.item img {
+  height: 100px;
+  cursor: pointer;
+}
+
+/* Hide text by default */
+.caption {
+  display: none;
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  background: #f4f4f4;
+  border-radius: 4px;
+  position:fixed;
+  bottom: 10px;
+}
+
+/* Show text only when its corresponding radio button is checked */
+.item input[type="radio"]:checked ~ .caption {
+  display: block;
+}
